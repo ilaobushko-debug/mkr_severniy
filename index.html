@@ -1,0 +1,353 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000; min-height: 14.0px}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; -webkit-text-stroke: #000000; min-height: 16.0px}
+    font.f1 {font: 13.0px Courier; font-kerning: none; -webkit-text-stroke: 0px #000000}
+    font.f2 {font: 12.0px Times; font-kerning: none; -webkit-text-stroke: 0px #000000}
+    font.f3 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><font face="Courier" size="4" class="f1">`</font><font face="Times" size="3" class="f2">html</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;!DOCTYPE html&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;html lang="ru"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;head&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;meta charset="UTF-8"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;title&gt;РќР°С€ РџРѕСЃРµР»РѕРє&lt;/title&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;!-- РџРѕРґРєР»СЋС‡Р°РµРј СЃС‚РёР»Рё Tailwind РґР»СЏ РєСЂР°СЃРёРІРѕРіРѕ РґРёР·Р°Р№РЅР° --&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;!-- РџРѕРґРєР»СЋС‡Р°РµРј РёРєРѕРЅРєРё --&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;style&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">.hidden-view { display: none !important; }</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/style&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/head&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;body class="bg-gray-100 min-h-screen font-sans flex flex-col"&gt;</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;!-- Р’РµСЂС…РЅСЏСЏ РїР°РЅРµР»СЊ --&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;nav class="bg-emerald-700 text-white shadow-md p-4 flex justify-between items-center sticky top-0 z-10"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div class="flex items-center space-x-2"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;i class="fa-solid fa-house"&gt;&lt;/i&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;span class="font-bold text-lg"&gt;РќР°С€ РџРѕСЃРµР»РѕРє&lt;/span&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;!-- РљРЅРѕРїРєРё РїРµСЂРµРєР»СЋС‡РµРЅРёСЏ --&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;button id="nav-to-admin" class="text-emerald-100 hover:text-white flex items-center text-sm"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;i class="fa-solid fa-shield-halved mr-1"&gt;&lt;/i&gt; Р’С…РѕРґ РґР»СЏ РЈРљ</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/button&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;button id="nav-to-form" class="text-emerald-100 hover:text-white flex items-center text-sm hidden-view"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;i class="fa-solid fa-user-plus mr-1"&gt;&lt;/i&gt; Рљ С„РѕСЂРјРµ</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/button&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/nav&gt;</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;!-- РћСЃРЅРѕРІРЅРѕР№ РєРѕРЅС‚РµРЅС‚ --&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;main class="flex-1 w-full max-w-md mx-auto p-4 flex flex-col relative"&gt;</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;!-- РРќР”РРљРђРўРћР  Р—РђР“Р РЈР—РљР --&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div id="loading-spinner" class="absolute inset-0 bg-gray-100 z-50 flex items-center justify-center"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div class="animate-spin rounded-full h-12 w-12 border-b-2 border-emerald-600"&gt;&lt;/div&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;!-- 1. Р¤РћР РњРђ Р”Р›РЇ Р–РР›Р¬Р¦РћР’ --&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div id="view-form" class="bg-white rounded-xl shadow-sm overflow-hidden hidden-view"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div class="bg-emerald-50 p-6 border-b border-emerald-100"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;h2 class="text-xl font-bold text-emerald-800 text-center"&gt;РђРЅРєРµС‚Р° Р¶РёР»СЊС†Р°&lt;/h2&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;p class="text-sm text-emerald-600 text-center mt-1"&gt;РџРѕР¶Р°Р»СѓР№СЃС‚Р°, СѓРєР°Р¶РёС‚Рµ РІР°С€Рё Р°РєС‚СѓР°Р»СЊРЅС‹Рµ РєРѕРЅС‚Р°РєС‚С‹&lt;/p&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;!-- РЎРѕРѕР±С‰РµРЅРёРµ РѕР± СѓСЃРїРµС…Рµ --&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div id="success-message" class="hidden-view p-8 flex-col items-center justify-center text-center"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;i class="fa-solid fa-circle-check text-5xl text-emerald-500 mb-4"&gt;&lt;/i&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;h2 class="text-2xl font-bold text-gray-800 mb-2"&gt;Р”Р°РЅРЅС‹Рµ РѕС‚РїСЂР°РІР»РµРЅС‹!&lt;/h2&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;p class="text-gray-600 mb-6"&gt;РЎРїР°СЃРёР±Рѕ. Р’Р°С€Р° РёРЅС„РѕСЂРјР°С†РёСЏ РґРѕР±Р°РІР»РµРЅР° РІ Р±Р°Р·Сѓ РґР°РЅРЅС‹С… РїРѕСЃРµР»РєР°.&lt;/p&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;button id="btn-fill-again" class="bg-emerald-600 text-white py-2 px-6 rounded-lg font-medium"&gt;Р—Р°РїРѕР»РЅРёС‚СЊ РµС‰Рµ СЂР°Р·&lt;/button&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;!-- РЎР°РјР° С„РѕСЂРјР° --&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;form id="resident-form" class="p-6 space-y-4"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;label class="block text-sm font-medium text-gray-700 mb-1"&gt;Р¤РРћ РїРѕР»РЅРѕСЃС‚СЊСЋ *&lt;/label&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div class="relative"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;i class="fa-solid fa-user text-gray-400"&gt;&lt;/i&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;input type="text" id="input-fio" required class="pl-10 w-full rounded-lg border border-gray-300 p-2.5 focus:ring-emerald-500 focus:border-emerald-500 outline-none" placeholder="РРІР°РЅРѕРІ РРІР°РЅ РРІР°РЅРѕРІРёС‡"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;label class="block text-sm font-medium text-gray-700 mb-1"&gt;РђРґСЂРµСЃ (РЅРѕРјРµСЂ СѓС‡Р°СЃС‚РєР°) *&lt;/label&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div class="relative"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;i class="fa-solid fa-location-dot text-gray-400"&gt;&lt;/i&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;input type="text" id="input-address" required class="pl-10 w-full rounded-lg border border-gray-300 p-2.5 focus:ring-emerald-500 focus:border-emerald-500 outline-none" placeholder="РЈС‡Р°СЃС‚РѕРє в„– 42"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;label class="block text-sm font-medium text-gray-700 mb-1"&gt;РћСЃРЅРѕРІРЅРѕР№ С‚РµР»РµС„РѕРЅ *&lt;/label&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div class="relative"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;i class="fa-solid fa-phone text-gray-400"&gt;&lt;/i&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;input type="tel" id="input-phone" required class="pl-10 w-full rounded-lg border border-gray-300 p-2.5 focus:ring-emerald-500 focus:border-emerald-500 outline-none" placeholder="+7 (999) 000-00-00"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;label class="block text-sm font-medium text-gray-700 mb-1"&gt;Р”РѕРї. С‚РµР»РµС„РѕРЅ&lt;/label&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div class="relative"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;i class="fa-solid fa-phone text-gray-300"&gt;&lt;/i&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;input type="tel" id="input-altPhone" class="pl-10 w-full rounded-lg border border-gray-300 p-2.5 focus:ring-emerald-500 focus:border-emerald-500 outline-none" placeholder="РўРµР»РµС„РѕРЅ СЃСѓРїСЂСѓРіРё(Р°) / РѕС…СЂР°РЅС‹"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div class="flex items-start pt-2"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div class="flex items-center h-5"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;input id="input-consent" type="checkbox" required class="w-4 h-4 text-emerald-600 border-gray-300 rounded"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;label for="input-consent" class="ml-2 text-sm text-gray-600"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">РЇ РґР°СЋ СЃРѕРіР»Р°СЃРёРµ РЅР° РѕР±СЂР°Р±РѕС‚РєСѓ Рё С…СЂР°РЅРµРЅРёРµ РјРѕРёС… РїРµСЂСЃРѕРЅР°Р»СЊРЅС‹С… РґР°РЅРЅС‹С…. *</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/label&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;button type="submit" id="btn-submit" class="w-full bg-emerald-600 text-white rounded-lg p-3 font-semibold mt-4 hover:bg-emerald-700 transition-colors"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">РћС‚РїСЂР°РІРёС‚СЊ РґР°РЅРЅС‹Рµ</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/button&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/form&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;!-- 2. Р’РҐРћР” Р”Р›РЇ РђР”РњРРќРђ --&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div id="view-admin-login" class="bg-white rounded-xl shadow-sm p-8 mt-10 w-full hidden-view"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div class="flex justify-center mb-4"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div class="bg-emerald-100 p-4 rounded-full"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;i class="fa-solid fa-lock text-2xl text-emerald-700"&gt;&lt;/i&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;h2 class="text-xl font-bold text-center text-gray-800 mb-6"&gt;РџР°РЅРµР»СЊ РЈРїСЂР°РІР»СЏСЋС‰РµРіРѕ&lt;/h2&gt;</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;form id="login-form" class="space-y-4"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;label class="block text-sm text-center text-gray-600 mb-2"&gt;Р’РІРµРґРёС‚Рµ PIN-РєРѕРґ (1234)&lt;/label&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;input type="password" id="input-pin" class="w-full text-center text-2xl tracking-widest rounded-lg border border-gray-300 p-3 outline-none" placeholder="****" maxlength="4"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;p id="login-error" class="text-red-500 text-xs text-center mt-2 hidden-view"&gt;РќРµРІРµСЂРЅС‹Р№ PIN-РєРѕРґ&lt;/p&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;button type="submit" class="w-full bg-gray-800 text-white rounded-lg p-3 font-semibold hover:bg-gray-900"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">Р’РѕР№С‚Рё</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/button&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/form&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;!-- 3. РџРђРќР•Р›Р¬ РђР”РњРРќРђ (Р‘РђР—Рђ) --&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div id="view-dashboard" class="flex flex-col h-full hidden-view"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div class="flex justify-between items-center mb-4 bg-white p-3 rounded-lg shadow-sm"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;h2 class="text-lg font-bold text-gray-800"&gt;Р‘Р°Р·Р° Р¶РёР»СЊС†РѕРІ&lt;/h2&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div class="flex items-center"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;span id="total-count" class="bg-emerald-100 text-emerald-800 text-xs font-bold px-2 py-1 rounded-full mr-3"&gt;Р’СЃРµРіРѕ: 0&lt;/span&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;button id="btn-logout" class="text-gray-500 hover:text-red-600 p-1" title="Р’С‹Р№С‚Рё"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;i class="fa-solid fa-right-from-bracket"&gt;&lt;/i&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/button&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div id="residents-list" class="space-y-3 pb-6"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;!-- РЎСЋРґР° Р±СѓРґСѓС‚ Р·Р°РіСЂСѓР¶Р°С‚СЊСЃСЏ РґР°РЅРЅС‹Рµ --&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/main&gt;</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;!-- Р›РћР“РРљРђ РџР РР›РћР–Р•РќРРЇ --&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;script type="module"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">import { getFirestore, collection, addDoc, onSnapshot, serverTimestamp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">// ==========================================</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">// РќРђРЎРўР РћР™РљР Р‘РђР—Р« Р”РђРќРќР«РҐ FIREBASE</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">// ==========================================</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">const myFirebaseConfig = {</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">apiKey: "",<span class="Apple-converted-space"> </span></font></p>
+<p class="p1"><font face="Times" size="3" class="f2">authDomain: "",</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">projectId: "",</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">storageBucket: "",</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">messagingSenderId: "",</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">appId: ""</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">};</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">const config = typeof <i>firebase_config !== 'undefined' ? JSON.parse(</i>firebase_config) : myFirebaseConfig;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">const app_id = typeof <i>app_id !== 'undefined' ? </i>app_id : 'my-village-app';</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">const app = initializeApp(config);</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">const auth = getAuth(app);</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">const db = getFirestore(app);</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">let currentUser = null;</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">const views = {</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">form: document.getElementById('view-form'),</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">login: document.getElementById('view-admin-login'),</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">dashboard: document.getElementById('view-dashboard')</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">};</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">const navBtns = {</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">toAdmin: document.getElementById('nav-to-admin'),</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">toForm: document.getElementById('nav-to-form')</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">};</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">const loadingSpinner = document.getElementById('loading-spinner');</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">function showView(viewName) {</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">Object.values(views).forEach(v =&gt; v.classList.add('hidden-view'));</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">views[viewName].classList.remove('hidden-view');</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">if (viewName === 'form') {</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">navBtns.toAdmin.classList.remove('hidden-view');</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">navBtns.toForm.classList.add('hidden-view');</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">} else {</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">navBtns.toAdmin.classList.add('hidden-view');</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">navBtns.toForm.classList.remove('hidden-view');</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">}</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">}</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">navBtns.toAdmin.addEventListener('click', () =&gt; showView('login'));</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">navBtns.toForm.addEventListener('click', () =&gt; showView('form'));</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">document.getElementById('btn-logout').addEventListener('click', () =&gt; {</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">document.getElementById('input-pin').value = '';</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">showView('form');</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">});</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">async function initAuth() {</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">try {</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">if (typeof <i>initial_auth_token !== 'undefined' &amp;&amp; </i>initial_auth_token) {</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">await signInWithCustomToken(auth, __initial_auth_token);</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">} else {</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">await signInAnonymously(auth);</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">}</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">currentUser = auth.currentUser;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">loadingSpinner.classList.add('hidden-view');</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">showView('form');</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">loadResidents();<span class="Apple-converted-space"> </span></font></p>
+<p class="p1"><font face="Times" size="3" class="f2">} catch (e) {</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">console.error("РћС€РёР±РєР° Р‘Р”", e);</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">loadingSpinner.classList.add('hidden-view');</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">}</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">}</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">initAuth();</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">const form = document.getElementById('resident-form');</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">const successMsg = document.getElementById('success-message');</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">const btnSubmit = document.getElementById('btn-submit');</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">form.addEventListener('submit', async (e) =&gt; {</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">e.preventDefault();</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">if(!currentUser) return;</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">btnSubmit.innerHTML = '&lt;i class="fa-solid fa-spinner fa-spin"&gt;&lt;/i&gt; РћС‚РїСЂР°РІРєР°...';</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">btnSubmit.disabled = true;</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">const data = {</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">fio: document.getElementById('input-fio').value,</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">address: document.getElementById('input-address').value,</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">phone: document.getElementById('input-phone').value,</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">altPhone: document.getElementById('input-altPhone').value,</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">timestamp: serverTimestamp(),</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">userId: currentUser.uid</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">};</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">try {</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">const collRef = collection(db, 'artifacts', app_id, 'public', 'data', 'residents');</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">await addDoc(collRef, data);</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">form.classList.add('hidden-view');</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">successMsg.classList.remove('hidden-view');</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">form.reset();</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">} catch (err) {</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">console.error(err);</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">alert("РћС€РёР±РєР° РѕС‚РїСЂР°РІРєРё. РџРѕРїСЂРѕР±СѓР№С‚Рµ СЃРЅРѕРІР°.");</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">} finally {</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">btnSubmit.innerHTML = 'РћС‚РїСЂР°РІРёС‚СЊ РґР°РЅРЅС‹Рµ';</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">btnSubmit.disabled = false;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">}</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">});</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">document.getElementById('btn-fill-again').addEventListener('click', () =&gt; {</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">successMsg.classList.add('hidden-view');</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">form.classList.remove('hidden-view');</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">});</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">document.getElementById('login-form').addEventListener('submit', (e) =&gt; {</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">e.preventDefault();</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">const pin = document.getElementById('input-pin').value;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">if (pin === '1234') {</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">document.getElementById('login-error').classList.add('hidden-view');</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">showView('dashboard');</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">} else {</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">document.getElementById('login-error').classList.remove('hidden-view');</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">}</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">});</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">function loadResidents() {</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">if(!currentUser) return;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">const collRef = collection(db, 'artifacts', app_id, 'public', 'data', 'residents');</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">onSnapshot(collRef, (snapshot) =&gt; {</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">const list = document.getElementById('residents-list');</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">const count = document.getElementById('total-count');</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">let dataArray = [];</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">snapshot.forEach(doc =&gt; dataArray.push({id: doc.id, ...doc.data()}));</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">dataArray.sort((a, b) =&gt; (b.timestamp?.toMillis() 0) - (a.timestamp?.toMillis() 0));</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">count.innerText = </font><font face="Courier" size="4" class="f1">Р’СЃРµРіРѕ: ${dataArray.length}</font><font face="Times" size="3" class="f2">;</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">if (dataArray.length === 0) {</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">list.innerHTML = </font><font face="Courier" size="4" class="f1">&lt;div class="text-center p-8 bg-white rounded border-dashed border text-gray-400"&gt;&lt;i class="fa-solid fa-users text-4xl mb-2"&gt;&lt;/i&gt;&lt;br&gt;РџРѕРєР° РЅРµС‚ Р·Р°СЏРІРѕРє&lt;/div&gt;</font><font face="Times" size="3" class="f2">;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">return;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">}</font></p>
+<p class="p2"><font class="f3"></font><br></p>
+<p class="p1"><font face="Times" size="3" class="f2">list.innerHTML = dataArray.map(res =&gt; `</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div class="bg-white rounded-lg shadow-sm p-4 border-l-4 border-emerald-500"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div class="flex justify-between items-start mb-2"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;h3 class="font-bold text-gray-900 leading-tight"&gt;${res.fio}&lt;/h3&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;span class="text-xs text-gray-400 whitespace-nowrap ml-2"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">${res.timestamp ? new Date(res.timestamp.toDate()).toLocaleDateString('ru-RU') : 'РўРѕР»СЊРєРѕ С‡С‚Рѕ'}</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/span&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div class="space-y-2 mt-3 text-sm"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div class="flex items-start"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;i class="fa-solid fa-location-dot text-gray-400 mr-2 mt-1"&gt;&lt;/i&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;span class="text-gray-700"&gt;${res.address}&lt;/span&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;div class="flex items-start"&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;i class="fa-solid fa-phone text-emerald-500 mr-2 mt-1"&gt;&lt;/i&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;a href="tel:${res.phone}" class="text-blue-600"&gt;${res.phone}&lt;/a&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">${res.altPhone ?<span class="Apple-converted-space"> </span></font></p>
+<p class="p1"><font face="Courier" size="4" class="f1">&lt;div class="flex items-start"&gt;</font></p>
+<p class="p1"><font face="Courier" size="4" class="f1">&lt;i class="fa-solid fa-phone text-gray-300 mr-2 mt-1"&gt;&lt;/i&gt;</font></p>
+<p class="p1"><font face="Courier" size="4" class="f1">&lt;span class="text-gray-600"&gt;${res.altPhone} (РґРѕРї)&lt;/span&gt;</font></p>
+<p class="p1"><font face="Courier" size="4" class="f1">&lt;/div&gt;</font><font face="Times" size="3" class="f2"> : ''}</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p1"><font face="Times" size="3" class="f2">&lt;/div&gt;</font></p>
+<p class="p1"><font face="Courier" size="4" class="f1">).join('');</font></p>
+<p class="p1"><font face="Courier" size="4" class="f1">}, (error) =&gt; {</font></p>
+<p class="p1"><font face="Courier" size="4" class="f1">console.error("РћС€РёР±РєР° С‡С‚РµРЅРёСЏ", error);</font></p>
+<p class="p1"><font face="Courier" size="4" class="f1">});</font></p>
+<p class="p1"><font face="Courier" size="4" class="f1">}</font></p>
+<p class="p1"><font face="Courier" size="4" class="f1">&lt;/script&gt;</font></p>
+<p class="p1"><font face="Courier" size="4" class="f1">&lt;/body&gt;</font></p>
+<p class="p1"><font face="Courier" size="4" class="f1">&lt;/html&gt;</font></p>
+<p class="p3"><font class="f3"></font><br></p>
+<p class="p3"><font class="f3"></font><br></p>
+<p class="p1"><font face="Courier" size="4" class="f1">``</font></p>
+</body>
+</html>
